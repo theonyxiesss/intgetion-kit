@@ -1,5 +1,5 @@
 export { cn } from "./cn";
-export { getDb, maxConnections } from "./db";
+export { getDb, getSqlClient, maxConnections } from "./db";
 export {
   errorCodes,
   authUnavailable,
