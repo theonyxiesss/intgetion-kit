@@ -1,11 +1,20 @@
 {
   "name": "@intgetion/kit",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Shared server helpers for INTGETION modules: database client, errors, logger, site URL, time zones, locales, money, Telegram, email layout.",
   "license": "UNLICENSED",
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./cn": "./src/cn.ts",
+    "./email-html": "./src/email-html.ts",
+    "./errors": "./src/errors.ts",
+    "./locale": "./src/locale.ts",
+    "./money": "./src/money.ts",
+    "./product": "./src/product.ts",
+    "./request-id": "./src/request-id.ts",
+    "./site": "./src/site.ts",
+    "./tz": "./src/tz.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
